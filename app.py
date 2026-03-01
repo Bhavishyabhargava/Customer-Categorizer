@@ -155,5 +155,9 @@ async def predictRouteClient(request: Request):
 
 
 if __name__ == "__main__":
+    print("\n" + "="*50)
+    print("🚀 Customer Categorizer App Started!")
+    print(f"🌐 Open in your browser: http://localhost:{APP_PORT}")
+    print("="*50 + "\n")
     app_run(app, host = APP_HOST, port =APP_PORT)
     
